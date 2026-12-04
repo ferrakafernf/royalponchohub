@@ -33,18 +33,35 @@ void pick_max() {
     (void)m;
 }
 
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
 extern "C" int hidden_vale();
-extern "C" void brisk_crescent();
-extern "C" void brisk_maple();
-extern "C" void placid_haven();
+extern "C" void bright_boulder();
+extern "C" void swift_spruce();
+extern "C" void eager_grove();
+extern "C" void serene_orbit();
 
 int main() {
     is_prime();
     swap_values();
     count_down();
     pick_max();
-    brisk_crescent();
-    brisk_maple();
-    placid_haven();
+    sum_squares();
+    sum_evens();
+    bright_boulder();
+    swift_spruce();
+    eager_grove();
+    serene_orbit();
     return hidden_vale();
 }
